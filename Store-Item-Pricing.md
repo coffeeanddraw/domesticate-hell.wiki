@@ -1,1 +1,0 @@
-// item pricing placeholder - list all price for store items // 
